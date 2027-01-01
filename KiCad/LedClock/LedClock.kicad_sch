@@ -2332,14 +2332,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Wall_Clock:USB C ADAPTER"
+		(symbol "Wall_Clock:USB_C_Breakout"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
+			(property "Reference" "J"
+				(at 1.27 12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2348,8 +2348,8 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "USB_C_Breakout"
+				(at 1.27 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2358,8 +2358,8 @@
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 0 0)
+			(property "Footprint" "Wall_Clock:USB_C_Breakout_22x12mm_SMD"
+				(at 1.27 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2370,6 +2370,28 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 1.27 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB-C breakout board, 22 x 12 mm, six 2.54 mm holes, 5.1k CC resistors on board. Soldered flat onto surface pads."
+				(at 1.27 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "USB-C power breakout module"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2380,7 +2402,7 @@
 					)
 				)
 			)
-			(property "Description" "USB C ADAPTER"
+			(property "ki_fp_filters" "USB_C_Breakout_22x12mm_SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2391,33 +2413,23 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*USB_C_adapter*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "USB C ADAPTER_1_0"
+			(symbol "USB_C_Breakout_0_1"
 				(rectangle
-					(start 0 0)
-					(end 17.78 -17.78)
+					(start -5.08 10.16)
+					(end 5.08 -10.16)
 					(stroke
-						(width 0.0254)
-						(type solid)
-						(color 128 0 0 1)
+						(width 0.254)
+						(type default)
 					)
 					(fill
 						(type background)
 					)
 				)
+			)
+			(symbol "USB_C_Breakout_1_1"
 				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 5.08)
+					(at 7.62 7.62 180)
+					(length 2.54)
 					(name "VBUS"
 						(effects
 							(font
@@ -2434,8 +2446,8 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 5.08)
+					(at 7.62 5.08 180)
+					(length 2.54)
 					(name "GND"
 						(effects
 							(font
@@ -2452,8 +2464,8 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 5.08)
+					(at 7.62 2.54 180)
+					(length 2.54)
 					(name "CC1"
 						(effects
 							(font
@@ -2470,8 +2482,8 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -10.16 0)
-					(length 5.08)
+					(at 7.62 0 180)
+					(length 2.54)
 					(name "D-"
 						(effects
 							(font
@@ -2488,8 +2500,8 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -12.7 0)
-					(length 5.08)
+					(at 7.62 -2.54 180)
+					(length 2.54)
 					(name "D+"
 						(effects
 							(font
@@ -2506,8 +2518,8 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -15.24 0)
-					(length 5.08)
+					(at 7.62 -5.08 180)
+					(length 2.54)
 					(name "CC2"
 						(effects
 							(font
@@ -3664,7 +3676,7 @@
 		(at 175.26 241.3)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ba70649f-2c07-4df0-87c2-ac6772934f88")
+		(uuid "bbde2218-0f43-4650-a6bf-d99f941514e8")
 	)
 	(junction
 		(at 340.36 177.8)
@@ -11867,9 +11879,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Wall_Clock:USB C ADAPTER")
-		(at 170.18 238.76 0)
-		(mirror y)
+		(lib_id "Wall_Clock:USB_C_Breakout")
+		(at 167.64 248.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11879,30 +11890,29 @@
 		(dnp no)
 		(uuid "7c3cd30d-d711-45a9-83cb-b69908081a00")
 		(property "Reference" "J1"
-			(at 152.4 238.76 0)
+			(at 162.56 237.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Value" "${ALTIUM_VALUE}"
-			(at 170.18 256.54 0)
-			(hide yes)
+		(property "Value" "USB-C breakout"
+			(at 162.56 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Wall_Clock:USB_C_adapter"
-			(at 170.18 238.76 0)
+		(property "Footprint" "Wall_Clock:USB_C_Breakout_22x12mm_SMD"
+			(at 167.64 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11913,7 +11923,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 238.76 0)
+			(at 167.64 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11923,8 +11933,8 @@
 				)
 			)
 		)
-		(property "Description" "USB C ADAPTER"
-			(at 170.18 238.76 0)
+		(property "Description" "USB-C breakout board, 22 x 12 mm, six 2.54 mm holes, 5.1k CC resistors on board. Soldered flat onto surface pads."
+			(at 167.64 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11934,8 +11944,8 @@
 				)
 			)
 		)
-		(property "DESC" "CONN HEADER VERT 6POS 2.54MM THD (HOLES ONLY)"
-			(at 164.592 238.76 0)
+		(property "DESC" "USB-C BREAKOUT BOARD 22X12MM 6 PIN"
+			(at 173.228 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11947,7 +11957,7 @@
 			)
 		)
 		(property "MFR" ""
-			(at 164.592 238.76 0)
+			(at 173.228 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11959,7 +11969,7 @@
 			)
 		)
 		(property "MFR PN" ""
-			(at 164.592 238.76 0)
+			(at 173.228 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11971,7 +11981,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" ""
-			(at 164.592 238.76 0)
+			(at 173.228 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11983,7 +11993,7 @@
 			)
 		)
 		(property "TOLERANCE" "N/A"
-			(at 164.592 238.76 0)
+			(at 173.228 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11995,14 +12005,14 @@
 			)
 		)
 		(property "DNP" ""
-			(at 152.4 256.54 0)
+			(at 162.56 264.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
+				(justify left bottom)
 			)
 		)
 		(pin "1"
@@ -14118,7 +14128,7 @@
 				)
 			)
 		)
-		(property "Description" "RTC PCF8563T"
+		(property "Description" "PCF8563 RTC module, board V1276, CR1220 backup cell, 6 pins, 42.3 x 16.9 mm"
 			(at 429.26 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -14129,7 +14139,7 @@
 				)
 			)
 		)
-		(property "SNAPEDA_LINK" "https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif+Systems/view-part/?ref=snap"
+		(property "SNAPEDA_LINK" ""
 			(at 429.26 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -14141,7 +14151,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "PACKAGE" "Package"
+		(property "PACKAGE" "Module"
 			(at 429.26 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -14165,7 +14175,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MF" "Espressif Systems"
+		(property "MF" ""
 			(at 429.26 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -14177,7 +14187,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MP" "ESP32-C3 SuperMini_TH"
+		(property "MP" "V1276"
 			(at 429.26 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -14189,7 +14199,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "CHECK_PRICES" "https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif+Systems/view-part/?ref=eda"
+		(property "CHECK_PRICES" ""
 			(at 429.26 256.54 0)
 			(hide yes)
 			(show_name no)
