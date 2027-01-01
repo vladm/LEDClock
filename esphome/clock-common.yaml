@@ -304,7 +304,7 @@ web_server:
 external_components:
   - source:
       type: git
-      url: https://github.com/daweizhangau/esphome_addressable_light_digital_display
+      url: https://github.com/vladm/esphome_addressable_light_digital_display
       ref: main
     refresh: 0s
 
