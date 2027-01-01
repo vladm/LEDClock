@@ -46,7 +46,7 @@ substitutions:
   board: esp32-c6-devkitc-1
   device_name: clock-common
   friendly_name: "Clock Common"
-  led_pin: GPIO4
+  led_pin: GPIO1
   num_leds: "116"
   strip_reverse: "true"
   # 4 digits, 4 LEDs per segment, ":..:" separator (clocks 2-4 layout)

@@ -26,7 +26,7 @@ A DIY 4-digit 7-segment clock built from WS2812B / SK6812 LED strips in a 3D-pri
 | LED strip | WS2812B or SK6812 RGB (not RGBW), GRB. Default layout: 116 LEDs, 4 LEDs per segment, 4 separator LEDs (`:..:`), strip wired right-to-left (R2 fitted, see [LED data direction](#led-data-direction)). Needs a 5 V supply sized for the LED count; the YAML sets no current limit. The 3.3 V data line may need a level shifter on some strips. |
 | PCF8563T RTC module (optional) | I2C address `0x51`. Power - check particular module requirement **3V vs 5V**. |
 
-Default pins: LED data `GPIO4`, I2C SDA `GPIO6`, SCL `GPIO7`. They suit the ESP32-C6 DevKitC-1 only, so change `board` and the pins together. For example, `esp32-clock.yaml` (XIAO ESP32-C5, no RTC package) uses `GPIO0` for LED data.
+Default pins: LED data `GPIO1`, I2C SDA `GPIO6`, SCL `GPIO7`. They suit the ESP32-C6 DevKitC-1 only, so change `board` and the pins together. For example, `esp32-clock.yaml` (XIAO ESP32-C5, no RTC package) keeps `GPIO1` for LED data but sets I2C to SDA `GPIO23`, SCL `GPIO24`.
 
 ## Schematics
 
@@ -89,7 +89,7 @@ esphome/
      device_name: kitchen-clock
      friendly_name: "Kitchen Clock"
      board: esp32-c6-devkitc-1
-     led_pin: GPIO4
+     led_pin: GPIO1
      # api_reboot_timeout: 0s   # set this if the clock runs without Home Assistant
 
    packages:
