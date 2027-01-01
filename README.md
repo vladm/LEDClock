@@ -23,7 +23,7 @@ A DIY 4-digit 7-segment clock built from WS2812B / SK6812 LED strips in a 3D-pri
 | Part | Notes |
 | --- | --- |
 | ESP32 board | Package default `esp32-c6-devkitc-1`; `esp32-clock.yaml` uses a Seeed XIAO ESP32-C5. ESP-IDF framework. |
-| LED strip | WS2812B or SK6812 RGB (not RGBW), GRB. Default layout: 116 LEDs, 4 LEDs per segment, 4 separator LEDs (`:..:`), strip wired right-to-left. Needs a 5 V supply sized for the LED count; the YAML sets no current limit. The 3.3 V data line may need a level shifter on some strips. |
+| LED strip | WS2812B or SK6812 RGB (not RGBW), GRB. Default layout: 116 LEDs, 4 LEDs per segment, 4 separator LEDs (`:..:`), strip wired right-to-left (R2 fitted, see [LED data direction](#led-data-direction)). Needs a 5 V supply sized for the LED count; the YAML sets no current limit. The 3.3 V data line may need a level shifter on some strips. |
 | PCF8563T RTC module (optional) | I2C address `0x51`. Power - check particular module requirement **3V vs 5V**. |
 
 Default pins: LED data `GPIO4`, I2C SDA `GPIO6`, SCL `GPIO7`. They suit the ESP32-C6 DevKitC-1 only, so change `board` and the pins together. For example, `esp32-clock.yaml` (XIAO ESP32-C5, no RTC package) uses `GPIO0` for LED data.
@@ -41,6 +41,24 @@ Front: LED strip segments, labelled per digit (`HD*` / `H*` hours, `MD*` / `M*` 
 Back: XIAO ESP32-C5 (U2) with external antenna, PCF8563 RTC module with coin cell (U3), U1, USB-C power input.
 
 ![Clock PCB, back with ESP32 and RTC module](media/clock-pcb-back.jpg)
+
+### LED data direction
+
+LED strips differ in which end is the data input (DIN). The PCB can feed the chain from either end, so it has two 470 Ω resistor positions, R1 and R2. **Fit only one of them, never both:** with both fitted, the LED driver (U1) is also connected to the data output of the last LED.
+
+Line up the strip's `GND` and `5V` pads with the PCB, then check where DIN ends up. The small round mark beside each strip position on the PCB is pad 1. The arrows on the strip point away from DIN. Use the same strip type for all segments.
+
+| Fit | When DIN is at | Data enters at | `strip_reverse` | `led_map` |
+| --- | --- | --- | --- | --- |
+| R1 | pad 1 (`IN` in the schematic) | `HD1` | `"false"` | the map below |
+| R2 | pad 2 (`OUT` in the schematic) | `M7` | `"true"` (default) | default |
+
+The board in the photos has R2 fitted. For a board with R1, add this to the `substitutions:` of the device file:
+
+```yaml
+  strip_reverse: "false"
+  led_map: "CCCCDDDDEEEEFFFFAAAABBBBGGGG CCCCDDDDEEEEFFFFAAAABBBBGGGG :..: CCCCDDDDEEEEFFFFAAAABBBBGGGG CCCCDDDDEEEEFFFFAAAABBBBGGGG"
+```
 
 ## 3D model
 

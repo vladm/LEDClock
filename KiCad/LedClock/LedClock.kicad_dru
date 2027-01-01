@@ -1,0 +1,6 @@
+(version 1)
+(rule "fab spacing" (constraint clearance (min 0.1mm)))
+(rule "fab pad to track" (constraint clearance (min 0.1mm)) (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+(rule "fab board edge" (constraint edge_clearance (min 0.2mm)))
+(rule "fab via holes" (constraint hole_to_hole (min 0.2mm)))
+(rule "fab pad holes" (constraint hole_to_hole (min 0.45mm)) (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Fabrication_Property != 'Heatsink pad' && B.Fabrication_Property != 'Heatsink pad'"))
