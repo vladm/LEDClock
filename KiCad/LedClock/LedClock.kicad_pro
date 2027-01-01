@@ -503,7 +503,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1524,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -514,11 +514,25 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.254,
         "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
+        "via_diameter": 0.508,
+        "via_drill": 0.254,
         "wire_width": 6
+      },
+      {
+        "name": "All Nets",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
+      },
+      {
+        "name": "No_TP",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": -1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -682,10 +696,25 @@
   },
   "sheets": [],
   "text_variables": {
+    "CLIENT_PCB_REV": "A001",
     "CLIENT_SCH_PARTNUMBER": "WALL_CLOCK_ESP32-C5_SCH",
     "CLIENT_SCH_REV": "B002",
+    "CUSTOMER_NAME": "WALL_CLOCK_ESP32-C5",
     "DRAFT": "",
+    "PCBA_DATEDRAWN": "<PCBA_DateDrawn>",
+    "PCBA_DOCNUMBER": "WALL_CLOCK_ESP32-C5",
+    "PCBA_DRAWNBY": "<PCBA_DrawnBy>",
+    "PCBA_REV": "B002",
+    "PCBA_SHEETTOTAL": "2",
+    "PCB_DATEDRAWN": "<PCB_DateDrawn>",
+    "PCB_DOCNUMBER": "WALL_CLOCK_PCB",
+    "PCB_DRAWNBY": "PCB_DrawnBy>",
+    "PCB_FILE_NAME_NO_PATH": "LedClock.kicad_pcb",
+    "PCB_REV": "A003",
+    "PCB_SHEETTOTAL": "1",
+    "PROJ_DOCNUMBER": "WALL_CLOCK_ESP32-C5",
     "PROJ_TITLE": "WALL_CLOCK_ESP32-C5",
+    "QT9_REV": "0_002",
     "SCH_DATEDRAWN": "<SCH_DateDrawn>",
     "SCH_DOCNUMBER": "WALL_CLOCK_SCH",
     "SCH_DRAWNBY": "BShogan",
