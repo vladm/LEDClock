@@ -698,7 +698,7 @@
   "text_variables": {
     "CLIENT_PCB_REV": "A001",
     "CLIENT_SCH_PARTNUMBER": "WALL_CLOCK_ESP32-C5_SCH",
-    "CLIENT_SCH_REV": "B002",
+    "CLIENT_SCH_REV": "B003",
     "CUSTOMER_NAME": "WALL_CLOCK_ESP32-C5",
     "DRAFT": "",
     "PCBA_DATEDRAWN": "<PCBA_DateDrawn>",
@@ -719,7 +719,7 @@
     "SCH_DOCNUMBER": "WALL_CLOCK_SCH",
     "SCH_DRAWNBY": "BShogan",
     "SCH_NUMPAGES": "2",
-    "SCH_REV": "B002"
+    "SCH_REV": "B003"
   },
   "tuning_profiles": {
     "meta": {

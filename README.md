@@ -30,7 +30,7 @@ Default pins: LED data `GPIO4`, I2C SDA `GPIO6`, SCL `GPIO7`. They suit the ESP3
 
 ## Schematics
 
-Wall clock schematic, Rev B002: [`media/WALL_CLOCK_SCH_Rev_B002.pdf`](media/WALL_CLOCK_SCH_Rev_B002.pdf).
+Wall clock schematic, Rev B003: [`media/WALL_CLOCK_SCH_Rev_B003.pdf`](media/WALL_CLOCK_SCH_Rev_B003.pdf).
 
 ## PCB
 
