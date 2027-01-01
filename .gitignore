@@ -208,3 +208,19 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Altium source project (kept locally)
+/Altium/
+
+# KiCad / Kelvin local state, locks, backups and caches
+.history/
+~*.lck
+*.kicad_prl
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+_autosave-*
+\#auto_saved_files#
+fp-info-cache
