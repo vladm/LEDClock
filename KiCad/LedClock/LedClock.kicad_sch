@@ -10029,7 +10029,7 @@
 				)
 			)
 		)
-		(property "Description" "ESP32-C5_XIAO"
+		(property "Description" "Seeed Studio XIAO ESP32-C5 module, external antenna"
 			(at 321.31 254 0)
 			(hide yes)
 			(show_name no)
@@ -10040,7 +10040,7 @@
 				)
 			)
 		)
-		(property "SNAPEDA_LINK" "https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif+Systems/view-part/?ref=snap"
+		(property "SNAPEDA_LINK" ""
 			(at 321.31 254 0)
 			(hide yes)
 			(show_name no)
@@ -10052,7 +10052,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "PACKAGE" "Package"
+		(property "PACKAGE" "Module"
 			(at 321.31 254 0)
 			(hide yes)
 			(show_name no)
@@ -10076,7 +10076,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MF" "Espressif Systems"
+		(property "MF" "Seeed Studio"
 			(at 321.31 254 0)
 			(hide yes)
 			(show_name no)
@@ -10088,7 +10088,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MP" "ESP32-C3 SuperMini_TH"
+		(property "MP" "XIAO ESP32-C5"
 			(at 321.31 254 0)
 			(hide yes)
 			(show_name no)
@@ -10100,7 +10100,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "CHECK_PRICES" "https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif+Systems/view-part/?ref=eda"
+		(property "CHECK_PRICES" ""
 			(at 321.31 254 0)
 			(hide yes)
 			(show_name no)
